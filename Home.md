@@ -4,6 +4,8 @@ Here is how thing should look like after running:
 
 ![Sync and Async Game of Life](https://gdurl.com/ntrB)
 
+Pattern you see is known as "Gosper's glider gun" and is mentioned on wikipedia under Game of Life article.
+
 On the left hand side is a classic, single-threaded Game of Life with on/off state represented by black/white pixels respectively.
 
 On the right hand side there is an async implementation of Game of Life based on papers mentioned in readme.
